@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+I'm Callum, a data & software engineer. I recently completed the [Northcoders](https://www.northcoders.com/) Data Engineering course, and I'm now focused on building reliable, scalable data systems.
+
+In a former life, I was an Assistant Professor in the philosophy of science.
+
+## Languages and tools
+
+[![My Skills](https://skillicons.dev/icons?i=py,postgres,terraform,aws,fastapi,github)](https://skillicons.dev)
+
 <!--
 **CDuguid/CDuguid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
